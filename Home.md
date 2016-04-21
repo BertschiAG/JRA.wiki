@@ -1,5 +1,5 @@
 ##Welcome to the JRA wiki!
-JRA is a library to interface the Joomla Rest API of [Annatech LLC](https://www.annatech) which is called cAPI.
+JRA is a library to interface the Joomla Rest API (cAPI) of [Annatech LLC](https://www.annatech).
 
 The cAPI is an API for Joomla, which allows you to change the content of articles, modify users and much more.
 

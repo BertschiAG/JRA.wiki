@@ -8,4 +8,4 @@ We use the cAPI in Production and we were thinking: "Why should everyone waste h
 The JRA is distributed under the GPL-3.0 license.
 
 ## Installing JRA
-For installing Guzzle see the [README](https://github.com/BertschiAG/JRA/blob/master/README.md).
+For installing JRA see the [README](https://github.com/BertschiAG/JRA/blob/master/README.md).
